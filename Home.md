@@ -1,1 +1,1 @@
-Welcome to the ainoha-core wiki!
+# Welcome to the ainoha-core wiki!
